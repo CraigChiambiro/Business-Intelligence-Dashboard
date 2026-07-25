@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="docs/images/dashboard_overview.png" width="100%">
+  <img src="images/HOME1.png" width="100%">
 </p>
 
 # 📊 Business Intelligence Dashboard
@@ -94,7 +94,7 @@ Business-Intelligence-Dashboard
 
 ## 📊 Dashboard Overview
 
-![Dashboard](docs/images/dashboard_overview.png)
+![Dashboard](docs/images/HOME1.png)
 
 ---
 
