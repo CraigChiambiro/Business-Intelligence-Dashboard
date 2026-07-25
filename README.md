@@ -7,9 +7,9 @@
 <p align="center">
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
 ![Plotly](https://img.shields.io/badge/Plotly-3F4F75?style=for-the-badge&logo=plotly&logoColor=white)
 
 </p>
@@ -18,49 +18,50 @@
 
 # 📌 Project Overview
 
-This project is an interactive Business Intelligence dashboard that analyzes retail sales data to uncover business trends, monitor key performance indicators (KPIs), and forecast future sales.
+The **Business Intelligence Dashboard** is an interactive analytics application built with **Python** and **Streamlit** to help businesses transform raw retail sales data into meaningful insights.
 
-Built using Python and Streamlit, the dashboard enables users to explore sales performance through dynamic visualizations and predictive analytics.
+The dashboard enables users to explore sales performance, monitor key business metrics, identify trends, evaluate product performance, and forecast future sales using machine learning and data visualization techniques. Streamlit makes it easy to build and share interactive data applications for analytics and machine learning. :contentReference[oaicite:0]{index=0}
 
 ---
 
 # 🌐 Live Demo
 
-🔗 **(Add your Streamlit deployment link here if deployed)**
+🔗 **https://business-intelligence-dashboard-d45w4b2aodajmpikapk4wt.streamlit.app/**
 
-> **Note:** If hosted on the free Streamlit Community Cloud, the application may enter sleep mode after inactivity. Simply click **"Yes, get this app back up!"** to wake it.
+> **Note:** This application is hosted on the free Streamlit Community Cloud. If it has gone to sleep, simply click **"Yes, get this app back up!"** and it will be available within a minute. :contentReference[oaicite:1]{index=1}
 
 ---
 
 # 🎯 Business Problem
 
-Businesses rely on accurate sales insights to make informed decisions regarding inventory, marketing, and revenue growth.
+Businesses generate large volumes of sales data every day, but raw data alone provides little value without analysis.
 
-This dashboard demonstrates how Business Intelligence and predictive analytics can transform raw sales data into meaningful business insights.
+This dashboard helps decision-makers:
 
----
-
-# 📊 Dashboard Features
-
-- 📈 Sales trend analysis
-- 💰 Revenue performance tracking
-- 📦 Product performance analysis
-- 🏙️ Regional sales insights
-- 📅 Monthly sales trends
-- 🤖 Sales forecasting
-- 📊 Interactive dashboard
+- Monitor sales performance
+- Identify revenue trends
+- Compare product performance
+- Analyze customer behaviour
+- Forecast future sales
+- Make data-driven business decisions
 
 ---
 
-# 🤖 Predictive Analytics
+# ✨ Key Features
 
-The dashboard includes a machine learning forecasting model used to estimate future sales trends based on historical data.
-
-This demonstrates how predictive analytics can support business planning and strategic decision-making.
+- 📈 Sales Trend Analysis
+- 📊 Interactive KPI Dashboard
+- 📦 Product Performance Analysis
+- 💳 Payment Method Distribution
+- ⭐ Customer Rating Distribution
+- 🔍 Dynamic Data Filtering
+- 📅 Sales Forecasting
+- 🤖 AI-Based Business Recommendations
+- 📋 Dataset Preview
 
 ---
 
-# 🛠️ Technology Stack
+# 🛠 Technology Stack
 
 - Python
 - Streamlit
@@ -76,12 +77,9 @@ This demonstrates how predictive analytics can support business planning and str
 ```text
 Business-Intelligence-Dashboard
 │
-├── data
+├── images/
 │
-├── notebooks
-│
-├── docs
-│   └── images
+├── data/
 │
 ├── app.py
 ├── requirements.txt
@@ -90,25 +88,116 @@ Business-Intelligence-Dashboard
 
 ---
 
+# 📸 Dashboard Gallery
+
+## 🏠 Dashboard Home
+
+![Dashboard Home](images/HOME1.png)
+
+---
+
+## 📈 Sales Trend Over Time
+
+![Sales Trend](images/Sales Trend over time.png)
+
+---
+
+## 📦 Total Sales by Product
+
+![Products](images/Total sales by Product.png)
+
+---
+
+## 💳 Payment Methods
+
+![Payment Methods](images/Payment Methods.png)
+
+---
+
+## ⭐ Customer Rating Distribution
+
+![Customer Rating](images/Customer rating distribution.png)
+
+---
+
+## 🔍 Interactive Data Filters
+
+![Filters](images/Filter data.png)
+
+---
+
+## 📋 Dataset Preview
+
+![Dataset](images/Dataset Preview.png)
+
+---
+
+## 📅 Sales Forecast
+
+![Forecast](images/Sale Forecast.png)
+
+---
+
+## 📈 Predicted Future Sales
+
+![Future Sales](images/Predicted Future sales.png)
+
+---
+
+## 💡 AI Business Recommendations
+
+![Recommendations](images/Business recommendations.png)
+
+---
+
+# 📊 Business Insights
+
+The dashboard enables users to:
+
+- Identify top-performing products
+- Monitor monthly sales trends
+- Compare payment method usage
+- Analyze customer satisfaction
+- Detect business growth opportunities
+- Support strategic decision-making
+
+---
+
+# 🤖 Predictive Analytics
+
+The dashboard includes a machine learning forecasting component that estimates future sales trends based on historical retail data.
+
+Forecasting helps businesses improve:
+
+- Inventory planning
+- Budget forecasting
+- Marketing strategies
+- Revenue projections
+
+---
+
 # 💼 Business Value
 
-This solution demonstrates how Business Intelligence can support organizations by:
+This solution demonstrates practical Business Intelligence techniques by transforming retail data into actionable insights.
 
-- Monitoring business performance
-- Identifying top-performing products
-- Discovering sales trends
-- Supporting data-driven decision making
-- Forecasting future sales
+Benefits include:
+
+- Better business reporting
+- Improved operational visibility
+- Faster decision-making
+- Sales trend forecasting
+- Data-driven strategy planning
 
 ---
 
 # 🚀 Future Improvements
 
-- Add AI-powered business insights
-- Connect to live databases
-- Export reports to PDF
-- Multi-user authentication
+- Real-time database integration
+- Export reports to PDF and Excel
+- User authentication
+- AI-generated executive summaries
 - Advanced forecasting models
+- Cloud database support
 
 ---
 
