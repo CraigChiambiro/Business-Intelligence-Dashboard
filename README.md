@@ -90,20 +90,6 @@ Business-Intelligence-Dashboard
 
 ---
 
-# 📸 Dashboard Preview
-
-## 📊 Dashboard Overview
-
-![Dashboard](docs/images/HOME1.png)
-
----
-
-## 📈 Sales Analysis
-
-*(Add another dashboard screenshot here if available.)*
-
----
-
 # 💼 Business Value
 
 This solution demonstrates how Business Intelligence can support organizations by:
