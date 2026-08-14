@@ -2,7 +2,7 @@
   <img src="images/HOME1.png" width="100%">
 </p>
 
-# 📊 BI Dashboard
+# 📊 BI DASHBOARD
 <p align="center">
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
